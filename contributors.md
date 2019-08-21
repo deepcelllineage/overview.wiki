@@ -15,14 +15,10 @@
 
 ## Contributors
 
-- Kerrigan Blake [LinkedIn](https://www.linkedin.com/in/kerrigan-blake-486146a9/)
-  - PhD Student in the Lawson Lab
-- Nicholas Pervolarakis [LinkedIn](https://www.linkedin.com/in/nicholas-pervolarakis-060110a4/)
-  - PhD Student Kessenbrock Lab
-- Quy Nguyen [Lab Profile](http://kessenbrocklab.com/people/)
-  - PhD Student Kessenbrock Lab
-- Ryan Davis [LinkedIn](https://www.linkedin.com/in/ryan-davis-1b5629106/)
-  - PhD Student in the Lawson Lab
+- Kerrigan Blake, PhD Student Lawson Lab, [LinkedIn](https://www.linkedin.com/in/kerrigan-blake-486146a9/)
+- Nicholas Pervolarakis, PhD Student Kessenbrock Lab, [LinkedIn](https://www.linkedin.com/in/nicholas-pervolarakis-060110a4/)
+- Quy Nguyen, PhD Student Kessenbrock Lab, [Lab Profile](http://kessenbrocklab.com/people/)
+- Ryan Davis, PhD Student Lawson Lab, [LinkedIn](https://www.linkedin.com/in/ryan-davis-1b5629106/)
 - Sasha (Yating) Sheng, Software Engineer, [LinkedIn](https://www.linkedin.com/in/sasha-sheng-20998435/) [blog](http://www.sashasheng.com/)
 - Fred Monroe, Machine Learning Researcher, [WAMRI Profile](https://wamri.ai/)
 - Molly Beavers, Software Engineer, [LinkedIn](https://www.linkedin.com/in/molly-beavers-651025118/)
