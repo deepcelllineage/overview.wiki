@@ -19,7 +19,7 @@
 - Nicholas Pervolarakis, PhD Student Kessenbrock Lab, [LinkedIn](https://www.linkedin.com/in/nicholas-pervolarakis-060110a4/)
 - Quy Nguyen, PhD Student Kessenbrock Lab, [Lab Profile](http://kessenbrocklab.com/people/)
 - Ryan Davis, PhD Student Lawson Lab, [LinkedIn](https://www.linkedin.com/in/ryan-davis-1b5629106/)
-- Sasha (Yating) Sheng, Software Engineer, [LinkedIn](https://www.linkedin.com/in/sasha-sheng-20998435/) [blog](http://www.sashasheng.com/)
+- Sasha (Yating) Sheng, Software Engineer, [LinkedIn](https://www.linkedin.com/in/sasha-sheng-20998435/), [Blog](http://www.sashasheng.com/)
 - Fred Monroe, Machine Learning Researcher, [WAMRI Profile](https://wamri.ai/)
 - Molly Beavers, Software Engineer, [LinkedIn](https://www.linkedin.com/in/molly-beavers-651025118/)
 - Nicolas Tilmans, Bioinformatician, [LinkedIn](https://www.linkedin.com/in/ntilmans/)
