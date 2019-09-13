@@ -40,7 +40,31 @@ Somatic short variant discovery takes us from the aligned and annotated bam/sam 
 
 For details, see gatk Best Practices: [Somatic short variant discovery (SNVs + Indels)](https://software.broadinstitute.org/gatk/best-practices/workflow?id=11146)
 
-Be sure to choose the options relevant for mitochondrial DNA. 
+- see Additional Information at bottom of page
+
+Be sure to choose the options relevant for mitochondrial DNA: 
+
+1. Call candidate variants ([Mutect2](https://software.broadinstitute.org/gatk/documentation/tooldocs/current/org_broadinstitute_hellbender_tools_walkers_mutect_Mutect2.php))
+2. Calculate Contamination
+   1. [GetPileupSummaries](https://software.broadinstitute.org/gatk/documentation/tooldocs/current/org_broadinstitute_hellbender_tools_walkers_contamination_GetPileupSummaries.php)
+   2. [CalculateContamination](https://software.broadinstitute.org/gatk/documentation/tooldocs/current/org_broadinstitute_hellbender_tools_walkers_contamination_CalculateContamination.php)
+3. Learn Orientation Bias Artifacts ([LearnReadOrientationModel](https://gatkforums.broadinstitute.org/gatk/discussion/comment/57611))
+   1. Maybe this is wrapped in Mutect2, as `orientation_bias_mixture_model_filter` since August 2019. Some old code, from April 2019 is below:
+
+    gatk LearnReadOrientationModel \
+        -alt-table my-tumor-sample-alt.tsv \
+        -ref-hist my-tumor-sample-ref.metrics \
+        -alt-hist my-tumor-sample-alt-depth1.metrics \
+        -O my-tumor-sample-artifact-prior.tsv
+
+
+    gatk LearnReadOrientationModel \
+        -I f1r2.tar.gz \
+        -O read-orientation-model.tar.gz
+
+4. Filter Variants ([FilterMutectCalls](https://software.broadinstitute.org/gatk/documentation/tooldocs/current/org_broadinstitute_hellbender_tools_walkers_mutect_filtering_FilterMutectCalls.php))
+5. Annotate Variants (Functional Annotator aka [Funcotator](https://software.broadinstitute.org/gatk/documentation/tooldocs/current/org_broadinstitute_hellbender_tools_funcotator_Funcotator.php))
+
 
 ### Example
 
